@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solitaire Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-board">
+
+        <div id="score-board">
+            <div id="timer">Time: 00:00:00</div>
+            <div id="score">Score: 0</div>
+            <div id="moves">Moves: 0</div>
+        </div>
+
+        <div id="content">
+
+            <div id="left-pile">
+                <div id="stock"></div>
+                <div id="waste"></div>
+                <button id="undo-btn">UNDO</button>
+                <button id="new-game-btn">NEW GAME</button>
+            </div>
+
+            <div id="middle-pile">
+                <div id="tableau">
+                    <div class="tableau-column" id="column-1"></div>
+                    <div class="tableau-column" id="column-2"></div>
+                    <div class="tableau-column" id="column-3"></div>
+                    <div class="tableau-column" id="column-4"></div>
+                    <div class="tableau-column" id="column-5"></div>
+                    <div class="tableau-column" id="column-6"></div>
+                    <div class="tableau-column" id="column-7"></div>
+                </div>
+            </div>
+
+            <div id="right-pile">
+                <div class="foundation"></div>
+                <div class="foundation"></div>
+                <div class="foundation"></div>
+                <div class="foundation"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card face-up red">
+        <div class="card-top">A ♥</div>
+        <div class="card-center">♥</div>
+        <div class="card-bottom">A ♥</div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
