@@ -554,6 +554,6 @@ document.getElementById("new-game-btn").addEventListener("click", () => {
     startTimer();
 });
 
-// ============================================================
+
 startGame();
 startTimer();
